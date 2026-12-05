@@ -1,14 +1,14 @@
 # Machine-updated by .github/update-opencode-desktop.sh — do not edit by hand.
 {
-  version = "2.4.4";
+  version = "2.4.5";
   systems = {
     x86_64-linux = {
       arch = "amd64";
-      deb = "sha256-3MaE9Jvmesk5A10PC6TqJSkrBpYuzmoVnjWVN/VXMhc=";
+      deb = "sha256-om4MsWAs4LFhj0shKPKgCdrfmUNchTwtbtDiQnig9Qg=";
     };
     aarch64-linux = {
       arch = "arm64";
-      deb = "sha256-B5u+nV3sy8GTCOXeUOr/rtxWft9iNWd0uXhysKnMn7E=";
+      deb = "sha256-hvtP+MFhiZ6TtEbf31rJ0MJ4jQprxmrfA1k6QQtetWE=";
     };
   };
 }
